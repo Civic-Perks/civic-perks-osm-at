@@ -1,10 +1,10 @@
 {
- "schema": "civic-perks.osm-places/country/1/index",
+ "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "AT",
   "name": "Austria"
  },
- "at": "2026-12-05T07:53:06Z",
+ "at": "2026-12-05T08:08:09Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -124,6 +124,39 @@
  "bytes": 18929191,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 52558,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13098,
+    "bytes": 899764
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 13069,
+    "bytes": 899766
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 13057,
+    "bytes": 899742
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 12989,
+    "bytes": 899802
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 345,
+    "bytes": 25296
+   }
+  ],
+  "bytes": 3624370,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
  "repository": "civic-perks-osm-at",
  "repositoryOf": 1,
  "repositoryIndex": 1
