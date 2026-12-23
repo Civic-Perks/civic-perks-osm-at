@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.65,"west":15.35,"north":47.66,"east":15.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2184046969",47.65202,15.35936,"","amenity/parking"],["way/190077548",47.65407,15.35594,"Sommerauer","landuse/farmyard"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.17,"west":16.57,"north":48.18,"east":16.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11892060201",48.17727,16.57892,"","amenity/toilets"],["way/30201028",48.17763,16.57916,"Friedhof Oberhausen","landuse/cemetery"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.25,"west":15.77,"north":47.26,"east":15.78},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3668346354",47.25701,15.77979,"","public_transport/stop_position"],["node/3668346337",47.25703,15.77983,"Kranzbauer","highway/bus_stop"]]}

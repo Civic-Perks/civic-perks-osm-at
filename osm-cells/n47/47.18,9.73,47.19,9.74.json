@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.18,"west":9.73,"north":47.19,"east":9.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/206451383",47.18262,9.73746,"Kraftwerk Unterstufe Lutz","building/yes"],["node/10097052681",47.18271,9.73737,"","amenity/charging_station"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.72,"west":15.19,"north":48.73,"east":15.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7622960000",48.72391,15.19713,"","amenity/hunting_stand"],["way/160203728",48.72714,15.19928,"Biogasanlage","power/generator"]]}
